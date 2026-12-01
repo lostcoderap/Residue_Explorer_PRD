@@ -95,4 +95,4 @@ Rscript tests/check_analysis.R "C:/path/to/client-csv-files"
 
 ## AI use
 
-This project is level 4 for AI use. ChatGPT and Claude were used to help write the first version of the app, the tests and this README, and for debugging and accessibility fixes. Everything was tested and checked by the author.
+ChatGPT and Claude were used to assist, testing, debugging and accessibility fixes. Everything was tested and checked by the author.
